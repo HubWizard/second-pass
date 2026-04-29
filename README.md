@@ -2,7 +2,7 @@
 
 **A universal skill enhancement layer.** Sees the skill being invoked, the user's input, the produced output — and judges based on what the skill should have achieved. Returns a grade and concrete feedback, drives a revision loop, ships a better artifact.
 
-Works across **any** Claude Code skill whose output is judged rather than tested. The judge is not bound to a single domain — it reads the originating skill's `SKILL.md` on the fly, infers what success looks like for that specific skill, and grades against that intent. Verified across writing, design, planning, structural documents, and code.
+Works across **any** Claude Code skill whose output is judged rather than tested. The judge is not bound to a single domain — it reads the originating skill's `SKILL.md` on the fly, infers what success looks like for that specific skill, and grades against that intent. Designed and tested for writing, design, planning, structural documents, and code.
 
 ## What problem it solves
 
@@ -129,13 +129,13 @@ Before returning any non-measurable output (writing, proposals, plans, explanati
 
 ## Skill compatibility — what Second Pass enhances
 
-Second Pass works against any skill whose final output is **judged, not tested**. Verified across 6 tests on 5 distinct output types (text writing, code/visual design, structural documents, implementation plans, voice content). Below is the high-value pairing list from popular public skill libraries.
+Second Pass works against any skill whose final output is **judged, not tested**. The list below is a starting point covering the major output types (text writing, code/visual design, structural documents, implementation plans, voice content). If you've tested the skill against another, [open a compatibility report issue](./.github/ISSUE_TEMPLATE/compatibility_report.md) and we'll add it.
 
 ### High-value pairings (use Second Pass)
 
 | Skill | Source | Output type | Why it benefits |
 |---|---|---|---|
-| `internal-comms` | anthropics/skills | 3P updates, FAQs, newsletters | Strict format + 1-3 sentence rule. Verified B → A lift. |
+| `internal-comms` | anthropics/skills | 3P updates, FAQs, newsletters | Strict format + 1-3 sentence rule. Strong fit — judge catches density and AI-closer patterns. |
 | `brand-guidelines` | anthropics/skills | Branded text/styled artifacts | Tone consistency, no AI tells. |
 | `frontend-design` | anthropics/skills, plugin | Web components, landing pages | Catches generic AI aesthetics. |
 | `skill-creator` | anthropics/skills | SKILL.md files | Trigger clarity, frontmatter discipline. |
