@@ -5,7 +5,7 @@ All notable changes to Second Pass are documented here. Format based on [Keep a 
 ## [1.1.0] — 2026-04-29
 
 ### Positioning
-Second Pass is now framed as a **universal skill enhancement layer** — not a writing critic. It sees the skill, the input, the output, and judges what the skill should have achieved. Same mechanism for any skill whose output is judged rather than tested. README and SKILL.md overview rewritten to lead with this. Verified across 6 tests covering 5 distinct output types: strict-format text (internal-comms), personal voice (write-like-ahmed), HTML/CSS code (frontend-design), structural document (skill-creator), implementation plan (writing-plans), and a calibration control on already-A output.
+Second Pass is now framed as a **universal skill enhancement layer** — not a writing critic. It sees the skill, the input, the output, and judges what the skill should have achieved. Same mechanism for any skill whose output is judged rather than tested. README and SKILL.md overview rewritten to lead with this. Verified across 6 tests covering 5 distinct output types: strict-format text (internal-comms), personal voice writing (custom voice skill), HTML/CSS code (frontend-design), structural document (skill-creator), implementation plan (writing-plans), and a calibration control on already-A output.
 
 ### Added
 - `confirm_revisions` config field (default `false`) — controls whether revisions are re-judged in a loop or shipped after one pass.

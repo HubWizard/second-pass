@@ -10,7 +10,7 @@ Most Claude Code skills produce outputs that have no automatic quality floor. A 
 
 The naive fix is to write a critic for each skill: a writing critic, a design critic, a plan critic. That doesn't scale — there are hundreds of public skills, and most users won't author their own critic for each one they install.
 
-Second Pass takes the universal route. **One skill enhancement layer that adapts to whatever skill produced the output.** It reads the originating skill, understands its intent, and applies a single A–F rubric grounded in *that* skill's standards. Same machinery for `internal-comms`, `frontend-design`, `writing-plans`, `proposal-writer`, or any community skill from `obra/superpowers`, `anthropics/skills`, or `ComposioHQ/awesome-claude-skills`.
+Second Pass takes the universal route. **One skill enhancement layer that adapts to whatever skill produced the output.** It reads the originating skill, understands its intent, and applies a single A–F rubric grounded in *that* skill's standards. Same machinery for `internal-comms`, `frontend-design`, `writing-plans`, or any community skill from `obra/superpowers`, `anthropics/skills`, or `ComposioHQ/awesome-claude-skills`.
 
 ## How it works
 
@@ -143,8 +143,7 @@ Second Pass works against any skill whose final output is **judged, not tested**
 | `tailored-resume-generator` | ComposioHQ/awesome-claude-skills | Resumes | Specificity over fluff. |
 | `superpowers:brainstorming` | obra/superpowers | Design exploration notes | Output coherence. |
 | `superpowers:writing-plans` | obra/superpowers | Implementation plans | Plan completeness, step clarity. |
-| `write-like-ahmed`, `proposal-writer` | (custom) | Voice writing | AI-tell stripping, voice fidelity. |
-| `humanizer` | (custom) | De-AI'd text | Cross-check voice rules held. |
+| Any custom voice / brand-style skill | (your own) | Tone-sensitive writing | AI-tell stripping, voice fidelity, rule adherence. |
 
 ### Skip (measurable output)
 

@@ -10,7 +10,7 @@ description: Use when about to return a non-measurable output — writing, propo
 
 A universal **skill enhancement layer**. Sits over any Claude Code skill, sees what was invoked, the user's input, and the produced output — then judges based on what the skill should have achieved. Returns a grade (A–F) plus concrete drop-in feedback, drives revision (and optionally iterates) until a user-configurable passing bar is met.
 
-The judge is not bound to any single domain. It reads the originating skill's `SKILL.md` on the fly, infers what success looks like for that specific skill, and grades against that. Same mechanism enhances `internal-comms`, `frontend-design`, `writing-plans`, `proposal-writer`, or any community skill — verified across writing, design, code, structural documents, and implementation plans. Non-measurable = quality is a judgment call, not a pass/fail check.
+The judge is not bound to any single domain. It reads the originating skill's `SKILL.md` on the fly, infers what success looks like for that specific skill, and grades against that. Same mechanism enhances `internal-comms`, `frontend-design`, `writing-plans`, or any community skill — verified across writing, design, code, structural documents, and implementation plans. Non-measurable = quality is a judgment call, not a pass/fail check.
 
 ## When to use
 
