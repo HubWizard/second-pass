@@ -1,7 +1,8 @@
 ---
 name: second-pass
-version: 1.1.0
 description: Use when about to return a non-measurable output — writing, proposals, plans, explanations, designs, drafts, or any artifact whose quality is judged rather than tested. Also use when the user says "second pass this", "grade this", "is this good enough?", "self-judge", "iterate on this". Do NOT use for measurable outputs (passing tests, successful deploys, compile output, API 200s). Invoke before delivery to the user, not after.
+metadata:
+  version: 1.1.0
 ---
 
 # Second Pass
